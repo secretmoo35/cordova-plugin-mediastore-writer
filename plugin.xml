@@ -1,0 +1,20 @@
+<plugin id="cordova-plugin-mediastore-writer" version="1.0.0">
+  <name>MediaStoreWriter</name>
+
+  <js-module src="www/mediastore.js" name="MediaStoreWriter">
+    <clobbers target="MediaStoreWriter" />
+  </js-module>
+
+  <platform name="android">
+
+    <config-file parent="/*" target="res/xml/config.xml">
+      <feature name="MediaStoreWriter">
+        <param name="android-package" value="com.mediastore.writer.MediaStoreWriter" />
+      </feature>
+    </config-file>
+
+    <source-file src="src/android/MediaStoreWriter.java"
+                 target-dir="app/src/main/java/com/mediastore/writer" />
+
+  </platform>
+</plugin>

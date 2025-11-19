@@ -1,0 +1,19 @@
+{
+  "name": "cordova-plugin-mediastore-writer",
+  "version": "1.0.0",
+  "description": "Write image to MediaStore without permissions for Android 10+",
+  "cordova": {
+    "id": "cordova-plugin-mediastore-writer",
+    "platforms": ["android"]
+  },
+  "keywords": [
+    "cordova",
+    "android",
+    "plugin",
+    "mediastore",
+    "save image",
+    "no-permission"
+  ],
+  "author": "YourName",
+  "license": "MIT"
+}
